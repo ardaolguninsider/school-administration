@@ -1,0 +1,20 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Manager = exports.Lesson = exports.ExamResult = exports.Exam = exports.Class = exports.Parent = exports.Student = void 0;
+const Class_1 = require("./Class");
+Object.defineProperty(exports, "Class", { enumerable: true, get: function () { return Class_1.Class; } });
+const Exam_1 = require("./Exam");
+Object.defineProperty(exports, "Exam", { enumerable: true, get: function () { return Exam_1.Exam; } });
+const ExamResult_1 = require("./ExamResult");
+Object.defineProperty(exports, "ExamResult", { enumerable: true, get: function () { return ExamResult_1.ExamResult; } });
+const Lesson_1 = require("./Lesson");
+Object.defineProperty(exports, "Lesson", { enumerable: true, get: function () { return Lesson_1.Lesson; } });
+const Manager_1 = require("./Manager");
+Object.defineProperty(exports, "Manager", { enumerable: true, get: function () { return Manager_1.Manager; } });
+const Parent_1 = require("./Parent");
+Object.defineProperty(exports, "Parent", { enumerable: true, get: function () { return Parent_1.Parent; } });
+const Student_1 = require("./Student");
+Object.defineProperty(exports, "Student", { enumerable: true, get: function () { return Student_1.Student; } });
+const entities = [Student_1.Student, Parent_1.Parent, Class_1.Class, Exam_1.Exam, ExamResult_1.ExamResult, Lesson_1.Lesson, Manager_1.Manager,];
+exports.default = entities;
+//# sourceMappingURL=index.js.map
